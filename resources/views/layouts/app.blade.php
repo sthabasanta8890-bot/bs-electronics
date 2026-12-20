@@ -18,7 +18,7 @@
             'active' => request()->routeIs('category', 'category.show', 'product.show'),
             'arrow' => true,
         ],
-        
+
         ['label' => 'Contact', 'href' => route('contact'), 'active' => request()->routeIs('contact'), 'arrow' => false],
     ];
 
@@ -31,7 +31,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title', 'Home') | Basanta Shishir Electronics</title>
-    @vite(['resources/css/app.css', 'resources/js/app.js'])
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <style type="text/tailwindcss">
+        @theme {
+            --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+            --font-display: "Playfair Display", Georgia, serif;
+
+            --color-ink: #030d0a;
+            --color-forest: #0f2d22;
+            --color-gold: #f1c64e;
+            --color-gold-soft: #ffdb62;
+        }
+    </style>
 </head>
 
 <body id="top">
@@ -295,7 +313,7 @@
 
 
     {{-- FOOTER --}}
-        {{-- FOOTER (short, with contact details) --}}
+    {{-- FOOTER (short, with contact details) --}}
     <footer id="contact" class="border-t border-green-900/50 bg-[#020a07]">
 
         <div class="h-px bg-gradient-to-r from-transparent via-yellow-400/60 to-transparent"></div>
@@ -310,7 +328,8 @@
                 <ul class="space-y-2 text-sm text-gray-300">
                     <li>📍 {{ $shopAddress }}</li>
                     <li>
-                        <a href="tel:+{{ $shopPhone }}" class="hover:text-yellow-400 transition">📞 +{{ $shopPhone }}</a>
+                        <a href="tel:+{{ $shopPhone }}" class="hover:text-yellow-400 transition">📞
+                            +{{ $shopPhone }}</a>
                     </li>
                 </ul>
 
@@ -329,9 +348,12 @@
                 <p>&copy; {{ date('Y') }} Basanta Shishir Electronics Pasal. All rights reserved.</p>
 
                 <div class="flex gap-4">
-                    <a href="{{ $facebookUrl }}" target="_blank" rel="noopener" class="hover:text-yellow-400 transition">Facebook</a>
-                    <a href="{{ $instagramUrl }}" target="_blank" rel="noopener" class="hover:text-yellow-400 transition">Instagram</a>
-                    <a href="{{ $tiktokUrl }}" target="_blank" rel="noopener" class="hover:text-yellow-400 transition">TikTok</a>
+                    <a href="{{ $facebookUrl }}" target="_blank" rel="noopener"
+                        class="hover:text-yellow-400 transition">Facebook</a>
+                    <a href="{{ $instagramUrl }}" target="_blank" rel="noopener"
+                        class="hover:text-yellow-400 transition">Instagram</a>
+                    <a href="{{ $tiktokUrl }}" target="_blank" rel="noopener"
+                        class="hover:text-yellow-400 transition">TikTok</a>
                 </div>
             </div>
         </div>
