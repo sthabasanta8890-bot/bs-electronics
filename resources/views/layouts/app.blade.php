@@ -1,7 +1,7 @@
 @php
     // ===== CHANGE THESE TO YOUR REAL SHOP DETAILS =====
-    $shopPhone = '9843607060'; // country code first, no + and no spaces
-    $shopWhatsapp = '9841985450'; // same format
+    $shopPhone = '9841985450'; // country code first, no + and no spaces
+    $shopWhatsapp = '9843607060'; // same format
     $shopEmail = 'shresthababuchan@gmail.com';
     $shopAddress = 'Gajuri 1, dhading NEPAL';
     $facebookUrl = '#';
