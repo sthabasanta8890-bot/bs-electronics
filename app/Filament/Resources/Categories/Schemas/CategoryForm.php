@@ -36,10 +36,10 @@ class CategoryForm
 
                 FileUpload::make('image')
                     ->image()
-                    ->disk('public')
+                    ->disk(config('filesystems.image_disk'))
                     ->directory('categories')
-                    ->visibility('public'),
-
+                    ->visibility(config('filesystems.image_disk') === 's3' ? 'private' : 'public'),
+                    
                 Toggle::make('status')
                     ->label('Show on website')
                     ->default(true),

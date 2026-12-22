@@ -27,17 +27,43 @@
 <!DOCTYPE html>
 <html lang="en">
 
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'Home') | Basanta Shishir Electronics</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
+    <!-- Primary SEO -->
+    <title>@yield('title', 'Electronics Shop & Repair in Gajuri, Dhading') | Basanta Shishir Electronics Pasal</title>
+
+    <meta name="description" content="@yield('meta_description', 'Visit Basanta Shishir Electronics Pasal in Gajuri, Dhading, Nepal for electronics, watch repair, radio repair and electronic appliance services.')">
+
+    <link rel="canonical" href="{{ url()->current() }}">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Basanta Shishir Electronics Pasal">
+    <meta property="og:title" content="@yield('title', 'Electronics Shop & Repair in Gajuri, Dhading') | Basanta Shishir Electronics Pasal">
+    <meta property="og:description" content="@yield('meta_description', 'Electronics sales and professional repair services in Gajuri, Dhading, Nepal.')">
+    <meta property="og:url" content="{{ url()->current() }}">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="@yield('title', 'Electronics Shop & Repair in Gajuri, Dhading') | Basanta Shishir Electronics Pasal">
+    <meta name="twitter:description" content="@yield('meta_description', 'Electronics sales and repair services in Gajuri, Dhading, Nepal.')">
+
+    <!-- Theme -->
+    <meta name="theme-color" content="#030d0a">
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
         rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <style type="text/tailwindcss">
         @theme {
@@ -51,6 +77,7 @@
         }
     </style>
 </head>
+
 
 <body id="top">
     <style>

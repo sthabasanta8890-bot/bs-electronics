@@ -25,7 +25,7 @@
                         <a href="{{ route('category.show', $category) }}"
                             class="group block w-2/5 shrink-0 overflow-hidden bg-[#0f2d22]">
                             @if ($category->image)
-                                <img src="{{ asset('storage/' . $category->image) }}" alt="{{ $category->name }}"
+                                <img src="{{ $category->image_url }}" alt="{{ $category->name }}"
                                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                             @else
                                 <div class="w-full h-full flex items-center justify-center text-5xl font-black gold-text">

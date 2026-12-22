@@ -44,9 +44,9 @@ class ProductForm
 
                 FileUpload::make('image')
                     ->image()
-                    ->disk('public')
+                    ->disk(config('filesystems.image_disk'))
                     ->directory('products')
-                    ->visibility('public'),
+                    ->visibility(config('filesystems.image_disk') === 's3' ? 'private' : 'public'),
 
                 TextInput::make('price')
                     ->numeric()
