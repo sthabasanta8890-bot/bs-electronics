@@ -79,6 +79,43 @@
 </head>
 
 
+<!-- Google Local Business Structured Data -->
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "@id": "https://bselectronics.com.np/#business",
+        "name": "Basanta Shishir Electronics Pasal",
+        "alternateName": "BS Electronics Pasal",
+        "url": "https://bselectronics.com.np",
+        "description": "Electronics shop in Gajuri-1, Dhading, Nepal, offering electronic products, watch repair, radio repair and electronic appliance repair services.",
+        "telephone": [
+            "+9779841985450",
+            "+9779843607060"
+        ],
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Gajuri-1, near Shree Adarsha Secondary School",
+            "addressLocality": "Gajuri",
+            "addressRegion": "Bagmati Province",
+            "addressCountry": "NP"
+        },
+        "areaServed": {
+            "@type": "Place",
+            "name": "Gajuri, Dhading, Nepal"
+        },
+        "knowsAbout": [
+            "Electronics",
+            "Watch Repair",
+            "Radio Repair",
+            "Electronic Appliance Repair",
+            "Electrical Supplies"
+        ]
+    }
+    </script>
+
+
+
 <body id="top">
     <style>
         body {
