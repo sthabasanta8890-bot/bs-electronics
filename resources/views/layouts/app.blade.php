@@ -77,11 +77,7 @@
             --color-gold-soft: #ffdb62;
         }
     </style>
-</head>
-
-
-<!-- Google Local Business Structured Data -->
-<script type="application/ld+json">
+    <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "Store",
@@ -114,6 +110,7 @@
         ]
     }
     </script>
+</head>
 
 
 
@@ -291,9 +288,9 @@
                             class="px-3 xl:px-4 py-2 rounded-xl whitespace-nowrap transition duration-300
                             {{ $link['active'] ? 'text-yellow-400 bg-yellow-400/10' : 'text-gray-300 hover:text-yellow-400 hover:bg-white/5' }}">
                             {{ $link['label'] }}
-                            @if ($link['arrow'])
-                                <span class="text-yellow-400 ml-1">⌄</span>
-                            @endif
+                            <span class="text-yellow-400 ml-1">
+                                {{ $link['arrow'] ? '⌄' : '' }}
+                            </span>
                         </a>
                     @endforeach
 
