@@ -33,6 +33,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Primary SEO -->
+    <meta name="google-site-verification" content="2rycSVX7SVNCZKaZdJCsUqVgnGkXsohSuxX_t0RPb1A" />
     <title>@yield('title', 'Electronics Shop & Repair in Gajuri, Dhading') | Basanta Shishir Electronics Pasal</title>
 
     <meta name="description" content="@yield('meta_description', 'Visit Basanta Shishir Electronics Pasal in Gajuri, Dhading, Nepal for electronics, watch repair, radio repair and electronic appliance services.')">
