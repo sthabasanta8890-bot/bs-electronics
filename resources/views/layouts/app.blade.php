@@ -1,10 +1,10 @@
 @php
     // ===== CHANGE THESE TO YOUR REAL SHOP DETAILS =====
-    $shopPhone = '9841985450'; // country code first, no + and no spaces
-    $shopWhatsapp = '9843607060'; // same format
+    $shopPhone = '9779841985450'; // country code first, no + and no spaces
+    $shopWhatsapp = '9779843607060'; // same format
     $shopEmail = 'shresthababuchan@gmail.com';
-    $shopAddress = 'Gajuri 1, dhading NEPAL';
-    $facebookUrl = '#';
+    $shopAddress = 'Gajuri-1, Dhading, Nepal';
+    $facebookUrl = '#'; // paste your page link to show it in the footer
     $instagramUrl = '#';
     $tiktokUrl = '#';
     // ===================================================
@@ -18,15 +18,11 @@
             'active' => request()->routeIs('category', 'category.show', 'product.show'),
             'arrow' => true,
         ],
-
         ['label' => 'Contact', 'href' => route('contact'), 'active' => request()->routeIs('contact'), 'arrow' => false],
     ];
-
-    $footerCategories = \App\Models\Category::where('status', true)->orderBy('name')->take(6)->get();
 @endphp
 <!DOCTYPE html>
 <html lang="en">
-
 
 <head>
     <meta charset="UTF-8">
@@ -58,7 +54,6 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
         rel="stylesheet">
@@ -77,9 +72,10 @@
             --color-gold-soft: #ffdb62;
         }
     </style>
+
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
+        "@@context": "https://schema.org",
         "@type": "Store",
         "@id": "https://bselectronics.com.np/#business",
         "name": "Basanta Shishir Electronics Pasal",
@@ -110,12 +106,12 @@
         ]
     }
     </script>
-</head>
 
-
-
-<body id="top">
     <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             background: #030d0a;
             color: #ffffff;
@@ -182,10 +178,6 @@
             margin-bottom: 8px;
         }
 
-        html {
-            scroll-behavior: smooth;
-        }
-
         /* FIRE EFFECT AROUND LOGO */
         .logo-fire {
             position: relative;
@@ -201,11 +193,9 @@
             inset: 5px;
             z-index: -1;
             border-radius: 50%;
-
             background:
                 radial-gradient(ellipse, rgba(255, 190, 40, .8), transparent 55%),
                 radial-gradient(ellipse, rgba(255, 75, 10, .6), transparent 70%);
-
             filter: blur(18px);
             opacity: 0;
             transform: scale(.75);
@@ -244,7 +234,9 @@
             }
         }
     </style>
+</head>
 
+<body id="top">
 
     <header class="sticky top-0 z-50 border-b border-green-900/50 bg-[#030d0a]/95 backdrop-blur-xl">
 
@@ -261,48 +253,34 @@
                     </span>
 
                     <span class="border-l border-yellow-500/50 pl-2 md:pl-3">
-
                         <span
-                            class="block text-base sm:text-lg lg:text-xl font-black italic tracking-wide leading-tight
-                        bg-gradient-to-r from-yellow-200 via-yellow-400 to-amber-500
-                        bg-clip-text text-transparent whitespace-nowrap">
+                            class="block text-base sm:text-lg lg:text-xl font-black italic tracking-wide leading-tight bg-gradient-to-r from-yellow-200 via-yellow-400 to-amber-500 bg-clip-text text-transparent whitespace-nowrap">
                             Basanta Shishir
                         </span>
-
                         <span
-                            class="block text-[9px] sm:text-[10px] md:text-xs uppercase
-                        tracking-[0.25em] md:tracking-[0.3em]
-                        text-gray-300 font-semibold mt-0.5">
+                            class="block text-[9px] sm:text-[10px] md:text-xs uppercase tracking-[0.25em] md:tracking-[0.3em] text-gray-300 font-semibold mt-0.5">
                             Electronics
                         </span>
-
                     </span>
                 </a>
 
-
                 {{-- DESKTOP NAVIGATION --}}
                 <div class="hidden lg:flex items-center gap-1 text-sm xl:text-base font-semibold">
-
                     @foreach ($navLinks as $link)
                         <a href="{{ $link['href'] }}"
-                            class="px-3 xl:px-4 py-2 rounded-xl whitespace-nowrap transition duration-300
-                            {{ $link['active'] ? 'text-yellow-400 bg-yellow-400/10' : 'text-gray-300 hover:text-yellow-400 hover:bg-white/5' }}">
+                            class="px-3 xl:px-4 py-2 rounded-xl whitespace-nowrap transition duration-300 {{ $link['active'] ? 'text-yellow-400 bg-yellow-400/10' : 'text-gray-300 hover:text-yellow-400 hover:bg-white/5' }}">
                             {{ $link['label'] }}
                             @if ($link['arrow'])
                                 <span class="text-yellow-400 ml-1">⌄</span>
                             @endif
                         </a>
                     @endforeach
-
                 </div>
-
 
                 {{-- MOBILE MENU BUTTON --}}
                 <button id="mobile-menu-button" type="button" aria-label="Toggle navigation menu" aria-expanded="false"
                     aria-controls="mobile-menu"
-                    class="lg:hidden flex items-center justify-center w-10 h-10
-                rounded-xl border border-green-800 text-yellow-400
-                hover:bg-yellow-400/10 transition duration-300">
+                    class="lg:hidden flex items-center justify-center w-10 h-10 rounded-xl border border-green-800 text-yellow-400 hover:bg-yellow-400/10 transition duration-300">
 
                     <svg id="menu-open-icon" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none"
                         viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
@@ -313,33 +291,25 @@
                         viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
                     </svg>
-
                 </button>
 
             </nav>
 
-
             {{-- MOBILE NAVIGATION --}}
             <div id="mobile-menu" class="hidden lg:hidden border-t border-green-900/60 py-3">
-
                 <div class="flex flex-col gap-1 text-base font-semibold">
-
                     @foreach ($navLinks as $link)
                         <a href="{{ $link['href'] }}"
-                            class="px-4 py-2.5 rounded-xl transition
-                            {{ $link['active'] ? 'text-yellow-400 bg-yellow-400/10' : 'text-gray-300 hover:text-yellow-400 hover:bg-white/5' }}">
+                            class="px-4 py-2.5 rounded-xl transition {{ $link['active'] ? 'text-yellow-400 bg-yellow-400/10' : 'text-gray-300 hover:text-yellow-400 hover:bg-white/5' }}">
                             {{ $link['label'] }}
                         </a>
                     @endforeach
-
                 </div>
-
             </div>
 
         </div>
 
     </header>
-
 
     {{-- MOBILE MENU JAVASCRIPT --}}
     <script>
@@ -368,21 +338,16 @@
         });
     </script>
 
-
     <main>
         @yield('content')
     </main>
 
-
-    {{-- FOOTER --}}
     {{-- FOOTER (short, with contact details) --}}
     <footer id="contact" class="border-t border-green-900/50 bg-[#020a07]">
 
         <div class="h-px bg-gradient-to-r from-transparent via-yellow-400/60 to-transparent"></div>
 
         <div class="max-w-[1500px] mx-auto px-6 lg:px-12 py-10 grid gap-8 md:grid-cols-3">
-
-
 
             {{-- Contact --}}
             <div>
@@ -392,6 +357,10 @@
                     <li>
                         <a href="tel:+{{ $shopPhone }}" class="hover:text-yellow-400 transition">📞
                             +{{ $shopPhone }}</a>
+                    </li>
+                    <li>
+                        <a href="mailto:{{ $shopEmail }}" class="hover:text-yellow-400 transition break-all">✉️
+                            {{ $shopEmail }}</a>
                     </li>
                 </ul>
 
@@ -410,12 +379,12 @@
                 <p>&copy; {{ date('Y') }} Basanta Shishir Electronics Pasal. All rights reserved.</p>
 
                 <div class="flex gap-4">
-                    <a href="{{ $facebookUrl }}" target="_blank" rel="noopener"
-                        class="hover:text-yellow-400 transition">Facebook</a>
-                    <a href="{{ $instagramUrl }}" target="_blank" rel="noopener"
-                        class="hover:text-yellow-400 transition">Instagram</a>
-                    <a href="{{ $tiktokUrl }}" target="_blank" rel="noopener"
-                        class="hover:text-yellow-400 transition">TikTok</a>
+                    @foreach (['Facebook' => $facebookUrl, 'Instagram' => $instagramUrl, 'TikTok' => $tiktokUrl] as $name => $url)
+                        @if ($url !== '#')
+                            <a href="{{ $url }}" target="_blank" rel="noopener"
+                                class="hover:text-yellow-400 transition">{{ $name }}</a>
+                        @endif
+                    @endforeach
                 </div>
             </div>
         </div>
