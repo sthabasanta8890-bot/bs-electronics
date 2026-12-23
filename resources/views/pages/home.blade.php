@@ -2,7 +2,8 @@
 
 @section('title', 'Best Electronics Shop & Repair in Gajuri, Dhading')
 
-@section('meta_description', 'Visit Basanta Shishir Electronics Pasal in Gajuri, Dhading for quality electronics, expert watch and radio repair, and professional electronic appliance services.')
+@section('meta_description', 'Visit Basanta Shishir Electronics Pasal in Gajuri, Dhading for quality electronics, expert
+    watch and radio repair, and professional electronic appliance services.')
 
 @section('content')
     {{-- HERO SECTION --}}
@@ -15,25 +16,26 @@
     </section>
 
 
+
     {{-- TRUST BAR --}}
-    <section class="max-w-[1500px] mx-auto px-5 lg:px-8 relative z-10 -mt-2">
+    <section class="max-w-[1500px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10 -mt-2">
 
         <div
-            class="glass-card rounded-2xl grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-yellow-500/50 py-5">
+            class="glass-card rounded-2xl grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-yellow-500/50 py-3 sm:py-5">
 
-            <div class="flex items-center justify-center gap-4 p-3">
-                <span class="text-3xl gold-text">✦</span>
-                <span class="font-bold">Quality Products</span>
+            <div class="flex items-center justify-center gap-3 sm:gap-4 px-3 py-3 sm:p-4">
+                <span class="text-2xl sm:text-3xl gold-text shrink-0">✦</span>
+                <span class="font-bold text-sm sm:text-base text-center">Quality Products</span>
             </div>
 
-            <div class="flex items-center justify-center gap-4 p-3">
-                <span class="text-3xl gold-text">⚙</span>
-                <span class="font-bold">Expert Technicians</span>
+            <div class="flex items-center justify-center gap-3 sm:gap-4 px-3 py-3 sm:p-4">
+                <span class="text-2xl sm:text-3xl gold-text shrink-0">⚙</span>
+                <span class="font-bold text-sm sm:text-base text-center">Expert Technicians</span>
             </div>
 
-            <div class="flex items-center justify-center gap-4 p-3">
-                <span class="text-3xl gold-text">🤝</span>
-                <span class="font-bold">Reliable Service</span>
+            <div class="flex items-center justify-center gap-3 sm:gap-4 px-3 py-3 sm:p-4">
+                <span class="text-2xl sm:text-3xl gold-text shrink-0">🤝</span>
+                <span class="font-bold text-sm sm:text-base text-center">Reliable Service</span>
             </div>
 
         </div>
