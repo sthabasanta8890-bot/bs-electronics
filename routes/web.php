@@ -75,3 +75,17 @@ Route::get('/product/{product:slug}', function (Product $product) {
 Route::get('/contact', function () {
     return view('pages.contact');
 })->name('contact');
+
+// XML Sitemap for Google Search Console
+Route::get('/sitemap.xml', function () {
+    $categories = Category::where('status', true)->get(['slug']);
+
+    $products = Product::where('status', true)
+        ->whereHas('category', fn($q) => $q->where('status', true))
+        ->get(['slug']);
+
+    return response()
+        ->view('sitemap', compact('categories', 'products'))
+        ->header('Content-Type', 'application/xml');
+})->name('sitemap');
+
