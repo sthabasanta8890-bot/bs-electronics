@@ -1,5 +1,9 @@
 @extends('layouts.app')
 
+@section('title', 'Best Electronics Shop & Repair in Gajuri, Dhading')
+
+@section('meta_description', 'Visit Basanta Shishir Electronics Pasal in Gajuri, Dhading for quality electronics, expert watch and radio repair, and professional electronic appliance services.')
+
 @section('content')
     {{-- HERO SECTION --}}
     {{-- HERO BANNER --}}

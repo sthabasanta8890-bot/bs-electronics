@@ -1,6 +1,12 @@
+
 @extends('layouts.app')
 
+@section('title', 'Contact Electronics Shop in Gajuri, Dhading')
+
+@section('meta_description', 'Contact Basanta Shishir Electronics Pasal in Gajuri, Dhading, Nepal for electronics purchases, watch repair, radio repair and professional technical support.')
+
 @section('content')
+
     @php
         // =====================================
         // EDIT YOUR CONTACT DETAILS HERE
