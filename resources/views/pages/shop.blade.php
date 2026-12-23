@@ -53,7 +53,7 @@
 
                         <div class="h-56 overflow-hidden bg-[#0f2d22]">
                             @if ($product->image)
-                                <img src="{{ asset('storage/' . $product->image) }}" alt="{{ $product->name }}"
+                                <img src="{{ $product->image_url }}" alt="{{ $product->name }}"
                                     class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
                             @endif
                         </div>

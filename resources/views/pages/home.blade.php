@@ -72,7 +72,7 @@
                             class="category-card block bg-[#10251c] border border-green-900 rounded-xl p-3 text-center">
 
                             @if ($category->image)
-                                <img src="{{ asset('storage/' . $category->image) }}" class="h-36 w-full object-contain"
+                                <img src="{{ $category->image_url }}" class="h-36 w-full object-contain"
                                     alt="{{ $category->name }}">
                             @else
                                 <div class="h-36 w-full flex items-center justify-center text-5xl font-black gold-text">

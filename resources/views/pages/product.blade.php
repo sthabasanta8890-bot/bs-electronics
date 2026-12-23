@@ -32,7 +32,7 @@
                 {{-- Product image --}}
                 <div class="glass-card rounded-3xl overflow-hidden">
                     @if ($product->image)
-                        <img src="{{ asset('storage/' . $product->image) }}" alt="{{ $product->name }}"
+                        <img src="{{ $product->image_url }}" alt="{{ $product->name }}"
                             class="w-full max-h-[560px] object-cover">
                     @else
                         <div class="h-96 bg-[#0f2d22]"></div>
