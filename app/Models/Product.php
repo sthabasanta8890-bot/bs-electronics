@@ -40,7 +40,10 @@ class Product extends Model
             }
 
             if (config('filesystems.image_disk') === 's3') {
-                return Storage::disk('s3')->url($this->image);
+                /** @var \Illuminate\Filesystem\FilesystemAdapter $disk */
+                $disk = Storage::disk('s3');
+
+                return $disk->url($this->image);
             }
 
             return asset('storage/' . $this->image);
