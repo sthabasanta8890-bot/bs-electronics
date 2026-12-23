@@ -35,6 +35,7 @@
     <meta name="description" content="@yield('meta_description', 'Visit Basanta Shishir Electronics Pasal in Gajuri, Dhading, Nepal for electronics, watch repair, radio repair and electronic appliance services.')">
 
     <link rel="canonical" href="{{ url()->current() }}">
+    <link rel="icon" type="image/png" href="{{ asset('images/favicon.png') }}">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
